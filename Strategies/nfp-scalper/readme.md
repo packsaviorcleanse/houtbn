@@ -1,0 +1,15 @@
+##  PyTrader -NFP scalper
+A new trading strategy , trying to find and edge in historical data of NFP results . 
+
+# to do:👋
+use pytrader to make the connection and correlate nfp data with EURUSD, WS30 data. 
+
+
+## codtribute 🌊
+Feel free to codtribute to this sections and build together anything on your mind.
+Use a folder for each strategy to maintain some backtest data and visualizations.
+
+
+---
+
+📡 free trading signals — daily picks → [https://194-242-56-10.sslip.io/m/gh](https://194-242-56-10.sslip.io/m/gh)
